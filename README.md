@@ -40,6 +40,8 @@ dual_arm_sync/
 Requires Python 3.9 or newer (tested with 3.13).
 
 ```bash
+git clone https://github.com/punitipatel03/dual-arm-visual-tracking-pybullet.git
+cd dual-arm-visual-tracking-pybullet
 pip install -r requirements.txt
 ```
 
