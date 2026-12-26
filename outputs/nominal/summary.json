@@ -1,0 +1,78 @@
+{
+  "acquisition_time_s": 8.566666666666666,
+  "final_state_B": "FROZEN",
+  "frames_captured": 1642,
+  "frames_dropped_channel": 0,
+  "frame_retention_tracking_pct": 100.0,
+  "frame_retention_motion_pct": 100.0,
+  "in_view_motion_pct": 100.0,
+  "center_err_px_motion": {
+    "mean": 0.987595479009185,
+    "max": 2.2291336946448532,
+    "rms": 1.0549690222774615
+  },
+  "center_err_norm_motion": {
+    "mean": 0.004937977395045925,
+    "max": 0.011145668473224266,
+    "rms": 0.005274845111387307
+  },
+  "depth_err_m_motion": {
+    "mean": 0.0003732786729818735,
+    "max": 0.0028666806631549857,
+    "rms": 0.0007936127918929998
+  },
+  "point_err_deg_motion": {
+    "mean": 0.26137746197587847,
+    "max": 0.5899485323836087,
+    "rms": 0.27920806382550273
+  },
+  "rel_pose_err_m_motion": {
+    "mean": 0.0019943355321450727,
+    "max": 0.004744788167615082,
+    "rms": 0.0021592614205756876
+  },
+  "center_err_px_tracking": {
+    "mean": 1.3525824238880377,
+    "max": 88.25250497685347,
+    "rms": 4.174031433171645
+  },
+  "depth_err_m_tracking": {
+    "mean": 0.002541414319238902,
+    "max": 0.3290867788236921,
+    "rms": 0.023333040343032522
+  },
+  "tracking_lag_ms": 2.2659570696538416,
+  "tracking_lag_method": "argmin_tau RMS(cam_yz(t) - obj_yz(t - tau)), motion phases",
+  "camera_latency_ms": 33.0,
+  "joint_limit_hits_steps": {
+    "A": 0,
+    "B": 0
+  },
+  "joint_limit_violations_steps": {
+    "A": 0,
+    "B": 0
+  },
+  "soft_limit_clamps_B": 0,
+  "min_clearance_arm_arm_m": 0.33578477326561507,
+  "min_clearance_arm_table_m_overall": 0.009995739479044799,
+  "min_clearance_arm_table_m_tracking": 0.10289518333501642,
+  "sim_time_s": 54.708333333333336,
+  "wall_time_s": 69.10021734237671,
+  "robot_a_path_error": {
+    "CIRCLE": {
+      "mean_mm": 0.02661168200423438,
+      "max_mm": 0.046139175579185766,
+      "perp_amp_mm": 0.003805059799730226
+    },
+    "LISSAJOUS": {
+      "mean_mm": 0.035135090967717414,
+      "max_mm": 0.055992520063380326,
+      "perp_amp_mm": 0.007758929927687008
+    },
+    "SINE": {
+      "mean_mm": 0.05344883671494261,
+      "max_mm": 0.09469039652379799,
+      "perp_amp_mm": 39.92108058800878
+    }
+  }
+}
